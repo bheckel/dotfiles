@@ -277,7 +277,7 @@ folder-hook . set index_format="%2C%Z%(%b%d)\\ %-10.10n:\\ %s"
 #folder-hook . set sort=date-sent
 folder-hook . set sort=last-date-received
 folder-hook . set sort=threads   # want cursor on msg 1
-folder-hook . save-hook . =trash
+folder-hook . save-hook . =saved
 
 folder-hook 'Cygwin' set index_format="[%-12.12n]\\ %s"
 # TODO folder-hook 'Cygwin' collapse-all .
