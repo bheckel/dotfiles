@@ -2672,7 +2672,7 @@ $ make 2>&1 | tee build.log
 $ make modules 2>&1 | tee -a build.log
 
 # Write a file from command line:
-$ sudo tee -a /etc/postfix/main.cf >/dev/null <<EOF
+$ sudo tee -a /etc/ostfix/main.cf >/dev/null <<EOF
 > myhostname = $(hostname -f)
 > EOF
 
@@ -4611,6 +4611,8 @@ sudo postfix check  # check valid postfix config file
 sudo vi /etc/aliases
 sudo systemctl reload postfix
 systemctl status postfix --no-pager -l
+
+journalctl -u postfix --since "yesterday" | grep -i reject
 
 dnf repolist  # e.g. ol8_developer_EPEL
 sudo dnf config-manager --enable ol8_developer_EPEL
